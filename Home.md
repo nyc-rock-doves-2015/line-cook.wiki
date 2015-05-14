@@ -1,8 +1,8 @@
 Presentation TODO
-[ ] Remove the “quit” command
-[ ] Find a "I don't have that ingredient" recipe 
-[ ] Find a good recipe with numbered, short steps
-[ ] Powerpoint
+- Remove the “quit” command
+- Find a "I don't have that ingredient" recipe 
+- Find a good recipe with numbered, short steps
+- Powerpoint
   - homepage slide
   - technologies used slide 
 
