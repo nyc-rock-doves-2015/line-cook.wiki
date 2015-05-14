@@ -7,6 +7,10 @@ Presentation TODO
   - technologies used slide 
 
 Introduction (2 min) -- Dan 
+-walk up and start airplay at Ben's homescreen
+-monologue 
+-hand off phone to Ben 
+
 Demo (5 minutes) -- All
   - chef in rock-dove mask wheels out table with a few bowls, knife, cutting board 
   - hand off phone to chef 
